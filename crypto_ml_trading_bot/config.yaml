@@ -1,0 +1,20 @@
+trading_pair: BTC/USDT
+timeframe: 1h
+starting_cash: 10000
+
+strategy:
+  min_confidence_to_buy: 0.58
+  max_confidence_to_sell: 0.42
+
+risk:
+  max_position_fraction: 0.2
+  stop_loss_pct: 0.03
+  take_profit_pct: 0.06
+  max_daily_loss_pct: 0.05
+
+ml:
+  test_size: 0.2
+  random_state: 42
+
+execution:
+  fee_pct: 0.001
